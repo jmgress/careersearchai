@@ -9,21 +9,16 @@ footer: 'James Gress | AI Director @ Accenture | https://jmgress.github.io/caree
 ![bg right:38%](img/00-jamesgress.png)
 
 ## James Gress
-_Emerging Technology and AI Lead / Accenture_
+_AI Director / Accenture_
 
 
 <i class="fa-brands fa-linkedin"></i> LinkedIn: [jamesgress](https://linkedin.com/in/jamesgress/)  
 <i class="fa-brands fa-github"></i> GitHub: [jmgress](https://github.com/jmgress)  
-<i class="fa-brands fa-x-twitter"></i> X.com: [@jmgress](https://x.com/jmgress)  
 <i class="fa-brands fa-meetup"></i> [Tampa Bay Generative AI Meetup](https://www.meetup.com/tampa-bay-generative-ai-meetup/)
 <!-- 
 Done 100's of Prototypes
 Taken 10 applications to Production ranging from simple RAG to more complex Agentic systems
 -->
-
----
-
-# 🎯 Landing Your Next Role
 
 ---
 
@@ -208,8 +203,6 @@ Nothing impresses an interviewer more than a candidate who's done their homework
 
 > **❌** "I hated working in finance, so I left."  
 > **✅** "Working in finance gave me valuable experience and helped me discover I'm more passionate about technology."
-
-- Every pivot is part of your story — tell it with purpose
 
 ### 🎬 Demo: Voice AI Mock Interview with Real-Time Feedback
 
