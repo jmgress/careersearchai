@@ -77,7 +77,51 @@ This is the thesis of the entire presentation. AI isn't here to do the work for 
 
 ---
 
-# 🧭 IV. What Do You Want to Do?
+# 💬 IV. Prompting Tips
+
+### Get Better Results by Structuring Your Prompts
+
+<div class="columns">
+<div>
+
+**🎯 Ask** — What do you want?
+Be specific about the output you need.
+
+**📋 Context** — What's the situation?
+Give background: role, company, experience level.
+
+**🎭 Persona** — Who should AI be?
+"Act as a hiring manager" or "You are a career coach."
+
+</div>
+<div>
+
+**🗣️ Tone** — How should it sound?
+Professional, conversational, confident, concise.
+
+**📝 Exemplars** — Show what good looks like.
+Provide examples of the format or style you want.
+
+</div>
+</div>
+
+<!--
+**Speaker Notes:**
+
+Before we jump into the demos, let's talk about how to get the best results from AI. The quality of what you get out depends entirely on what you put in. Think of it as five ingredients:
+
+1. **Ask** — Be clear about what you want. "Write me a resume" is okay. "Write me a one-page resume tailored to this job description that highlights my data skills" is much better.
+2. **Context** — Give AI the background it needs. Your experience level, the company you're targeting, the role, any constraints.
+3. **Persona** — Tell AI who to be. "Act as a hiring manager reviewing resumes" gives you a completely different output than "Act as a career coach helping me improve."
+4. **Tone** — Specify the voice. Professional for a cover letter. Conversational for a networking message. Confident for an interview practice session.
+5. **Exemplars** — If you have an example of what good looks like — a resume format you like, a follow-up email that impressed you — include it. AI will match the pattern.
+
+You'll see us use all five of these in the demos coming up. The better your prompt, the better your result.
+-->
+
+---
+
+# 🧭 V. What Do You Want to Do?
 
 ### The #1 Question People Ask Me
 
@@ -94,7 +138,7 @@ This is by far the most common question I get asked. "What should I do next?" An
 
 ---
 
-# 🗺️ V. Plan Your Career Journey
+# 🗺️ VI. Plan Your Career Journey
 
 ### AI Maps the Path Forward
 
@@ -118,7 +162,7 @@ Let's say you know you want to be a data engineer. AI can tell you: here's the t
 
 ---
 
-# 🧠 VI. Brain Dump Your Experience
+# 🧠 VII. Brain Dump Your Experience
 
 ### You Don't Need a Perfect Resume — You Need a Starting Point
 
@@ -155,7 +199,7 @@ Please take my unstructured experience and create a tailored, professional one-p
 
 ---
 
-# 🚫 VII. The "Golden Resume" Myth
+# 🚫 VIII. The "Golden Resume" Myth
 
 ### One Resume Does NOT Fit All
 
@@ -174,7 +218,7 @@ Here's a mistake almost everyone makes: they craft one "perfect" resume and send
 
 ---
 
-# ⚖️ VIII. Use AI Ethically
+# ⚖️ IX. Use AI Ethically
 
 ### Don't Lie. Don't Cheat. Don't Fake It.
 
@@ -193,7 +237,7 @@ This is critical. AI is a powerful tool, but it's only as ethical as the person 
 
 ---
 
-# 🔍 IX. Research the Company & Interviewer
+# 🔍 X. Research the Company & Interviewer
 
 ### Show Up Prepared — AI Does the Homework
 
@@ -222,7 +266,7 @@ Please help me prepare by:
 
 ---
 
-# 🎤 X. Practice Out Loud
+# 🎤 XI. Practice Out Loud
 
 ### Thinking ≠ Speaking
 
@@ -247,7 +291,7 @@ Here's a truth most people learn the hard way: thinking about an answer and actu
 
 ---
 
-# 🎥 XI. Be Present in Video Interviews
+# 🎥 XII. Be Present in Video Interviews
 
 - **Look into the camera** — not at the screen  
 - Place the interviewer's video **near your webcam**  
@@ -264,7 +308,7 @@ Video interviews are the norm now, and your engagement on camera reflects your p
 
 ---
 
-# 🧠 XII. Tell *Your* Story
+# 🧠 XIII. Tell *Your* Story
 
 ### Not Just the Project — Your Contribution
 
@@ -282,7 +326,7 @@ It's easy to get caught in "we" statements when discussing a team project. But h
 
 ---
 
-# 💡 XIII. Interview Tips
+# 💡 XIV. Interview Tips
 
 <div class="columns">
 <div>
@@ -315,7 +359,7 @@ Two quick tips that make a big difference. First: never just say "I don't know" 
 
 ---
 
-# 👤 XIV. Your Online Presence
+# 👤 XV. Your Online Presence
 
 ### What Would a Hiring Manager Think?
 
@@ -348,7 +392,7 @@ Based on what you find, give me:
 
 ---
 
-# 🤝 XV. Network Smart
+# 🤝 XVI. Network Smart
 
 ### 70–80% of Roles Are Landed Through Networking
 
@@ -376,7 +420,7 @@ Networking is still the number one way people land jobs. But it doesn't have to 
 
 ---
 
-# ✉️ XVI. Follow Through
+# ✉️ XVII. Follow Through
 
 ### The Follow-Up Is Where You Stand Out
 
@@ -413,7 +457,7 @@ Please write a follow-up email that:
 
 ---
 
-# 💡 XVII. Closing Thought
+# 💡 XVIII. Closing Thought
 
 > "Generative AI doesn't replace *you* — it helps present the best *version* of you."
 
