@@ -16,9 +16,10 @@ _AI Director / Accenture_
 <i class="fa-brands fa-github"></i> GitHub: [jmgress](https://github.com/jmgress)  
 <i class="fa-brands fa-meetup"></i> [Tampa Bay Generative AI Meetup](https://www.meetup.com/tampa-bay-generative-ai-meetup/)
 <!-- 
-Done 100's of Prototypes
-Taken 10 applications to Production ranging from simple RAG to more complex Agentic systems
--->
+25 years at Accenture
+Currently a AI director specializing on
+Delivering AI Solution and transforming teams to use AI to deliver
+I have interviewed 100's of people and will share my experiences throughout this talk-->
 
 ---
 
@@ -110,6 +111,9 @@ This is by far the most common question I get asked. "What should I do next?" An
 **Speaker Notes:**
 
 Let's say you know you want to be a data engineer. AI can tell you: here's the typical path — start with a degree or bootcamp in X, get certified in Y, aim for a junior role at Z, and here's what the next 5 years typically look like. Or if you're exploring, you can say: "I like problem-solving, I'm good with people, and I studied business." AI can suggest paths you might not have thought of. We're going to demo this live.
+
+**Sample Demo Prompt:**
+"I just graduated with a degree in business administration. I enjoy problem-solving, working with data, and I'm curious about technology. I don't have a specific career in mind yet. Based on my background and interests, can you suggest 3-5 career paths I should explore? For each one, lay out the typical journey — what skills I'd need, certifications worth getting, entry-level roles to target, and a realistic 5-year timeline to reach a mid-level position."
 -->
 
 ---
@@ -130,6 +134,23 @@ Let's say you know you want to be a data engineer. AI can tell you: here's the t
 **Speaker Notes:**
 
 This is one of the most powerful things AI can do for you. Most people stare at a blank resume template and freeze. Instead, just brain-dump everything you've ever done — projects, part-time jobs, volunteer work, coursework, hobbies, technologies you've played with. Don't worry about how it looks. Paste it into AI along with a job description, and watch it organize, prioritize, and tailor your experience into a resume that speaks directly to that role. We'll demo this right now.
+
+**Sample Demo Prompt:**
+"Here is everything I can think of about my experience, skills, and background (unstructured):
+
+- worked at Target for 2 years as cashier then team lead, managed schedules
+- business degree from USF, graduated 2024, took data analytics course and marketing
+- built a website for a local nonprofit as a class project using WordPress
+- know Excel pretty well, pivot tables, vlookup, some basic macros
+- used Tableau in school for a few projects, one on sales trends
+- volunteered at Habitat for Humanity, helped coordinate weekend builds
+- comfortable with PowerPoint, presented to groups of 30+
+- took an online Python course on Coursera, finished about half
+- good with people, helped train new cashier hires
+
+Here is the job description I'm targeting: [paste job description]
+
+Please take my unstructured experience and create a tailored, professional one-page resume that matches this job description. Use the employer's language and keywords. Prioritize the most relevant skills and experiences."
 -->
 
 ---
@@ -188,6 +209,15 @@ This is critical. AI is a powerful tool, but it's only as ethical as the person 
 **Speaker Notes:**
 
 Nothing impresses an interviewer more than a candidate who's done their homework. AI can summarize a company's mission, recent news, culture, and strategic priorities in seconds. It can also help you understand your interviewer's background — their role, their interests, their professional focus. This lets you tailor your talking points and ask informed questions. We're going to demo how to do this research quickly and effectively with AI.
+
+**Sample Demo Prompt:**
+"I have an interview for a Junior Data Analyst position at Accenture. My interviewer is Sarah Chen, a Managing Director in their Applied Intelligence practice in Tampa, FL.
+
+Please help me prepare by:
+1. Summarizing Accenture's mission, culture, and recent news relevant to their data and AI practice.
+2. Looking up Sarah Chen's professional background, focus areas, and any public talks or articles.
+3. Suggesting 3 thoughtful questions I could ask that show I've done my research.
+4. Identifying 2-3 talking points I should weave into my answers to align with what Accenture values."
 -->
 
 ---
@@ -210,6 +240,9 @@ Nothing impresses an interviewer more than a candidate who's done their homework
 **Speaker Notes:**
 
 Here's a truth most people learn the hard way: thinking about an answer and actually saying it out loud are completely different skills. You need to practice speaking your answers — hearing yourself, adjusting your tone, tightening your phrasing. AI voice tools can simulate a real interview, ask follow-up questions, and give you immediate feedback. One thing it's especially good at: helping you frame your career transitions positively. Instead of "I hated my old job," AI coaches you to say "That experience helped me discover what I'm really passionate about." We're going to do a live demo of this with real-time feedback.
+
+**Sample Demo Prompt (for ChatGPT Voice or similar):**
+"You are a hiring manager interviewing me for a Junior Data Analyst position at Accenture. Conduct a realistic 5-question behavioral interview. Ask one question at a time, wait for my spoken response, then give me brief feedback on: clarity, confidence, whether I used specific examples, and how I could improve. If I frame anything negatively (like complaining about a past job), coach me to reframe it positively. At the end, give me an overall score out of 10 and your top 3 tips for improvement."
 -->
 
 ---
@@ -301,6 +334,16 @@ Two quick tips that make a big difference. First: never just say "I don't know" 
 **Speaker Notes:**
 
 Here's something most people don't think about: before you even get an interview, someone has probably Googled you. Recruiters check LinkedIn. Some check Twitter, GitHub, or even Instagram. AI can do the same thing — scan your online presence and tell you what a hiring manager would see. Is it professional? Does it match your resume? Are there red flags? This is one of the easiest wins: clean up your profiles, make sure your skills are visible, and let AI tell you what needs work. We'll demo this.
+
+**Sample Demo Prompt:**
+"Pretend you are a hiring manager evaluating a candidate named [Your Name] for a Junior Data Analyst position. Search for any publicly available information about this person — LinkedIn, GitHub, social media, anything you can find.
+
+Based on what you find, give me:
+1. Your first impression as a hiring manager — would you move forward?
+2. What looks strong or professional about their online presence.
+3. Any red flags or gaps that might concern you.
+4. Specific recommendations for what to add, update, or remove.
+5. A professionalism score from 1-10 with explanation."
 -->
 
 ---
@@ -322,6 +365,13 @@ Here's something most people don't think about: before you even get an interview
 **Speaker Notes:**
 
 Networking is still the number one way people land jobs. But it doesn't have to be awkward or random. AI can find events that are specifically relevant to your career goals — not just "networking mixers" but industry meetups, tech conferences, volunteer opportunities, and professional groups. It can also draft outreach messages that feel natural, not salesy. And don't forget social proof: LinkedIn recommendations from managers, peers, and clients build instant credibility. AI can help you craft those requests too.
+
+**Sample Demo Prompt:**
+"I'm a recent graduate in the Tampa Bay, FL area looking to break into data analytics and AI. Help me find:
+1. Local meetups, professional groups, or recurring events in Tampa Bay focused on data, analytics, AI, or tech careers.
+2. Upcoming national or virtual conferences valuable for someone early in data analytics.
+3. Online communities (Slack, Discord, LinkedIn groups, subreddits) for connecting with professionals in this space.
+4. A short LinkedIn intro message I could send to someone I meet at one of these events — friendly, professional, not generic."
 -->
 
 ---
@@ -344,6 +394,21 @@ Networking is still the number one way people land jobs. But it doesn't have to 
 **Speaker Notes:**
 
 The follow-up is one of the most underrated parts of the job search. Most people either send a generic "thanks for your time" email or don't send anything at all. With AI, you can write a follow-up that references specific things you discussed, ties back to the company's goals, and reinforces why you're the right fit. It takes 5 minutes and it makes a lasting impression. We'll demo how to create one that's personalized and professional.
+
+**Sample Demo Prompt:**
+"I just finished an interview for a Junior Data Analyst position at Accenture. My interviewer was Sarah Chen, Managing Director in Applied Intelligence. Key things we discussed:
+
+- She asked about my Tableau experience and I shared my university sales trends project
+- We talked about Accenture's push into responsible AI and my interest in data ethics
+- She emphasized the team values communicating findings to non-technical stakeholders
+- She mentioned an upcoming healthcare data dashboard project
+
+Please write a follow-up email that:
+1. Thanks her specifically for insights she shared (not generic)
+2. References our conversation points naturally
+3. Reinforces why I'm a strong fit for this role and team
+4. Mentions my enthusiasm for the healthcare dashboard project
+5. Keeps it under 200 words"
 -->
 
 ---
