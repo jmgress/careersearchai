@@ -266,7 +266,54 @@ Please help me prepare by:
 
 ---
 
-# 🎤 XI. Practice Out Loud
+# � XI. Know Your Interviewers
+
+### Each Interview Type Tests Something Different
+
+<div class="columns">
+<div>
+
+**🧑‍💼 HR Screener**
+Culture fit, salary, availability
+*Showcase:* enthusiasm, alignment with values
+
+**🔧 Technical**
+Can you do the work?
+*Showcase:* hard skills, tools, problem-solving
+
+**👥 Behavioral**
+How do you handle situations?
+*Showcase:* STAR stories, teamwork, leadership
+
+</div>
+<div>
+
+**📊 Case / Presentation**
+Can you think on your feet?
+*Showcase:* structured reasoning, communication
+
+**🤝 Hiring Manager**
+Will you add value to *my* team?
+*Showcase:* relevant experience, strategic questions
+
+**👔 Executive / Panel**
+Big picture fit
+*Showcase:* confidence, vision, poise
+
+</div>
+</div>
+
+<!--
+**Speaker Notes:**
+
+Not all interviews are the same, and each type of interviewer is evaluating something different. An HR screener cares about culture fit and logistics. A technical interviewer wants to see you solve problems. A behavioral interviewer is listening for how you handled real situations — use the STAR method (Situation, Task, Action, Result). A case or presentation interview tests your ability to think and communicate under pressure. The hiring manager wants to know if you'll make their team better. And an executive or panel interview is about big-picture fit and composure.
+
+The key insight here: you can ask AI to simulate any of these types. When you practice, don't just practice "an interview" — practice for the specific type you're about to do. Tell AI: "You are a technical interviewer for a data analyst role — quiz me on SQL and Tableau." Or: "You are an HR screener — ask me behavioral and culture-fit questions." Tailoring your practice to the interview type is how you walk in prepared.
+-->
+
+---
+
+# 🎤 XII. Practice Out Loud
 
 ### Thinking ≠ Speaking
 
@@ -291,7 +338,7 @@ Here's a truth most people learn the hard way: thinking about an answer and actu
 
 ---
 
-# 🎥 XII. Be Present in Video Interviews
+# 🎥 XIII. Be Present in Video Interviews
 
 - **Look into the camera** — not at the screen  
 - Place the interviewer's video **near your webcam**  
@@ -308,7 +355,7 @@ Video interviews are the norm now, and your engagement on camera reflects your p
 
 ---
 
-# 🧠 XIII. Tell *Your* Story
+# 🧠 XIV. Tell *Your* Story
 
 ### Not Just the Project — Your Contribution
 
@@ -326,7 +373,7 @@ It's easy to get caught in "we" statements when discussing a team project. But h
 
 ---
 
-# 💡 XIV. Interview Tips
+# 💡 XV. Interview Tips
 
 <div class="columns">
 <div>
@@ -359,7 +406,7 @@ Two quick tips that make a big difference. First: never just say "I don't know" 
 
 ---
 
-# 👤 XV. Your Online Presence
+# 👤 XVI. Your Online Presence
 
 ### What Would a Hiring Manager Think?
 
@@ -392,7 +439,7 @@ Based on what you find, give me:
 
 ---
 
-# 🤝 XVI. Network Smart
+# 🤝 XVII. Network Smart
 
 ### 70–80% of Roles Are Landed Through Networking
 
@@ -420,7 +467,7 @@ Networking is still the number one way people land jobs. But it doesn't have to 
 
 ---
 
-# ✉️ XVII. Follow Through
+# ✉️ XVIII. Follow Through
 
 ### The Follow-Up Is Where You Stand Out
 
@@ -457,7 +504,7 @@ Please write a follow-up email that:
 
 ---
 
-# 💡 XVIII. Closing Thought
+# 💡 XIX. Closing Thought
 
 > "Generative AI doesn't replace *you* — it helps present the best *version* of you."
 
